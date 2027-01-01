@@ -44,7 +44,7 @@ require (
 	go.opentelemetry.io/otel/trace v1.37.0 // indirect
 	golang.org/x/crypto v0.52.0 // indirect
 	golang.org/x/sys v0.45.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	mellium.im/sasl v0.3.2 // indirect
 	xorm.io/builder v0.3.9 // indirect
 )
